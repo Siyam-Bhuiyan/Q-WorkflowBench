@@ -1,0 +1,5 @@
+requests
+pyyaml
+google-generativeai
+python-dotenv
+zizmor
