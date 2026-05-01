@@ -1,0 +1,3 @@
+sample_id,repo,language,workflow_type,mistral:latest_status,mistral:latest_zizmor_high,mistral:latest_zizmor_medium,mistral:latest_actionlint,mistral:latest_yamllint,mistral:7b-instruct-q4_K_M_status,mistral:7b-instruct-q4_K_M_zizmor_high,mistral:7b-instruct-q4_K_M_zizmor_medium,mistral:7b-instruct-q4_K_M_actionlint,mistral:7b-instruct-q4_K_M_yamllint,zizmor_high_diff,actionlint_diff
+huggingface_transformers_add-model-like,huggingface/transformers,python,ci_test,success,0,0,1,5,success,5,5,0,2,5,-1
+huggingface_transformers_build-ci-docker,huggingface/transformers,python,docker_build,success,0,0,0,3,success,0,0,1,2,0,1
